@@ -6,8 +6,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#8FBCE8">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'><path fill='%23C93A2E' d='M1 3h6v3H6v1H2V6H1z'/><path fill='%236E9A45' d='M4 1h2v1H5v1H4z'/></svg>">
-  <script type="module" crossorigin src="./assets/index-Z7RApTPS.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CSOb-liV.css">
+  <script type="module" crossorigin src="./assets/index-Bb-DueN1.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CWWRQb8a.css">
 </head>
 <body>
 <canvas id="view" aria-label="The flower valley"></canvas>
@@ -29,16 +29,21 @@
 <div id="way" aria-hidden="true"><span id="wayName"></span><ol id="wayBar"></ol></div>
 <div id="open" hidden>
   <button id="map" aria-label="Open the big map"><canvas id="land"></canvas><div id="marks"></div><i id="edge"></i><svg id="me" viewBox="-12 -12 24 24" aria-hidden="true"><path d="M0-10L8 9 0 4-8 9z"/></svg></button>
-  <button id="strip"><b id="goalName"></b><span id="goalFar"></span></button>
-  <div id="dead" role="status"><h2>Dead end!</h2>The bridge is broken. Only the golden apple gives you wings.<div id="parts"></div></div>
+  <button id="strip" aria-label="Open the quests"><span id="goalSign"></span><span id="goalText"><b id="goalName"></b><span id="goalMore"><span id="dots"></span><span id="goalFar"></span></span></span></button>
+  <div id="dead" role="status"><h2>Dead end!</h2>The bridge is broken. Only the golden apple gives you wings.<div id="parts" class="parts"></div></div>
   <div id="speedometer" aria-hidden="true"></div>
 </div>
 <div id="book" role="dialog" aria-label="Map" hidden>
   <img id="mapPicture" alt=""><i id="mapHalo"></i>
   <svg id="mapTrail" aria-hidden="true"><g id="mapWay"><polyline class="edge"/><polyline class="line"/></g></svg>
   <div id="spots"></div><svg id="mapMe" viewBox="-12 -12 24 24" aria-hidden="true"><path d="M0-11L8.5 9 0 4.5-8.5 9z"/></svg>
-  <div id="mapCard" class="wood"><b id="mapName"></b><span id="mapText"></span><span id="mapFar"></span><button id="mapGo">Ride there</button></div>
-  <button id="mapClose" aria-label="Close the map">✕</button>
+  <div id="mapCard" class="wood"><b id="mapName"></b><span id="mapText"></span><span id="mapTask"></span><span id="mapFar"></span><button id="mapGo">Ride there</button></div>
+  <div id="mapApple" class="wood"><b>Golden apple</b><span class="parts" id="mapParts"></span></div>
+</div>
+<div id="page" role="dialog" aria-label="Quests" hidden><div id="paper"></div></div>
+<div id="nav" hidden>
+  <button id="nav-map"><i></i>Map</button><button id="nav-bag"><i></i>Bag</button><button id="nav-quests"><i></i>Quests</button>
+  <button id="mapClose" aria-label="Back to the ride">✕</button>
 </div>
 <div id="say" role="status"></div>
 <div class="sheet" id="start"><div>
@@ -46,6 +51,7 @@
   <p id="intro">Ride through the flower valley to the rainbow gate. Collect fruit, jump the gates, and throw a fruit when the cheetah comes.</p>
   <div class="bar" id="bar"><i></i></div>
   <button class="big" id="play" disabled>Loading</button>
+  <button id="fresh" hidden>New game</button>
 </div></div>
 <div class="sheet" id="menu" hidden><div>
   <section><h2>This ride</h2><dl id="stats"></dl><h2 id="keysTitle" style="margin-top:18px">Keys</h2><dl id="keys"></dl></section>
