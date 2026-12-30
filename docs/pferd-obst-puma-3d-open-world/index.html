@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pferd, Obst, Puma</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#8FBCE8">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'><path fill='%23C93A2E' d='M1 3h6v3H6v1H2V6H1z'/><path fill='%236E9A45' d='M4 1h2v1H5v1H4z'/></svg>">
+  <script type="module" crossorigin src="./assets/index-DsB4N-t8.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D2OaMZu5.css">
+</head>
+<body>
+<canvas id="view" aria-label="The flower valley"></canvas>
+<div id="pad">
+  <div id="zone"></div>
+  <div class="c" id="stick" style="pointer-events:none"><i class="glass"></i>
+    <svg viewBox="-50 -50 100 100" stroke-width="3"><path d="M-38-7l-6 7 6 7M38-7l6 7-6 7"/><path class="four" d="M-38-7l-6 7 6 7M38-7l6 7-6 7M-7-38l7-6 7 6M-7 39h14"/></svg><i id="knob"></i><b>Steer</b></div>
+  <button class="c" id="jump" aria-label="Jump"><i class="glass"></i><i class="lit"></i>
+    <svg viewBox="-50 -50 100 100" stroke-width="4.4"><path d="M-25-1A25 25 0 0 1 23-6M11-6l13 5 4-14M-13 4v21M13 4v21M-19 10h38M-19 19h38"/></svg><b>Jump</b></button>
+  <button class="c" id="fruit" aria-label="Eat or throw a fruit"><i class="glass"></i><i class="lit"></i>
+    <svg class="fr" viewBox="-96 -96 192 192"><path fill="#fff" stroke="none" d="M-13.4 50Q-20.2 50 -26.3 46.6Q-32.3 43.2 -36.9 37.3Q-41.5 31.3 -44.1 23.5Q-46.7 15.7 -46.7 6.8Q-46.7 -3.5 -43.2 -11.1Q-39.7 -18.7 -33.3 -22.8Q-26.9 -27 -18.3 -27Q-13.9 -27 -9.6 -25.7Q-5.4 -24.5 0 -21.5Q5.4 -24.5 9.6 -25.7Q13.9 -27 18.3 -27Q27 -27 33.3 -22.8Q39.7 -18.7 43.2 -11.1Q46.7 -3.5 46.7 6.8Q46.7 15.7 44.1 23.5Q41.5 31.3 36.9 37.3Q32.3 43.2 26.3 46.6Q20.2 50 13.4 50Q10 50 6.8 49Q3.5 48 0 46Q-3.5 48 -6.7 49Q-10 50 -13.4 50ZM-2.8 -10.4Q-2.8 -16.3 -3.3 -21.1Q-3.8 -26 -4.8 -29.7Q-5.8 -33.5 -7.1 -36.1L-2.2 -38.6Q-0.7 -35.7 0.5 -31.4Q1.6 -27 2.2 -21.6Q2.8 -16.3 2.8 -10.4ZM-2.1 -26.9Q0.2 -39.3 7.1 -44.6Q14 -50 27.6 -50Q25.4 -37.8 18.4 -32.3Q11.4 -26.9 -2.1 -26.9Z"/></svg>
+    <svg class="face" viewBox="-50 -50 100 100"><path fill="#fff" stroke="none" fill-rule="evenodd" d="M-24-31Q-27-32-28-28L-28-1C-29 18-14 30 0 30S29 18 28-1L28-28Q27-32 24-31L9-20H-9ZM-22-22L-14-16.5-22-11ZM22-22L14-16.5 22-11ZM-6 6L-9-1-15-4.5-20.5-4.5-18.500 2-13 6ZM6 6L9-1 15-4.500 20.500-4.500 18.500 2 13 6ZM-5 11.500H5L0 17Z"/><path id="lip" stroke-width="2.4" d="M-7 7.500l2 6 4.500 5M7 7.500l-2 6-4.500 5M0 16v2.500M0 18.500q-3 4-7.500 3M0 18.500q3 4 7.500 3"/></svg>
+    <span id="count">3</span><b>Eat or throw</b></button>
+  <button class="c" id="speed" aria-label="Speed: tap for trot, double tap for gallop"><i class="glass"></i><i class="lit"></i>
+    <svg id="ring" viewBox="-50 -50 100 100"><circle r="45.700" stroke="rgba(30,34,40,.45)"/><circle id="arc" r="45.700" stroke="#78D660" stroke-linecap="butt" pathLength="10" stroke-dasharray="10 10"/></svg>
+    <svg viewBox="-98 -98 196 196"><g transform="translate(0 -9) scale(.86)"><path fill="#fff" stroke="none" d="M0 43.6Q1.7 43.6 3.6 43.3Q5.5 42.9 6.8 42.5Q8.1 42 8.1 41.5Q8.1 40.2 7.2 38.6Q6.3 36.9 4.8 35.4Q3.4 33.9 1.8 32.9Q1.8 31.4 -0 29.5Q-1.8 27.6 -4.3 27.1L-6.3 25.1Q-6.3 23.1 -7.3 21.3Q-8.3 19.5 -10.7 17.8Q-11.2 16.3 -11.3 14.8Q-11.4 13.2 -11.4 11.6Q-11.4 10.7 -11.5 10Q-11.5 9.2 -11.5 8.4Q-7.1 12.6 -2.3 14.6Q2.4 16.6 8.4 16.9Q12 20 15 22.2Q18 24.4 20.2 25.6L19.4 26.8Q18.8 26.6 17.7 26.5Q16.5 26.3 16.1 26.3Q14.5 26.3 12.9 27.5Q11.4 28.7 10.4 30.6Q9.4 32.5 9.4 34.8Q9.4 37.2 11.8 37.9Q14.1 38.5 17.3 38.5Q22.1 38.5 25.5 36.6Q28.9 34.6 29.8 29.5Q30 28.3 31 26.8Q31.9 25.4 31.9 23.2Q31.9 21.3 30.9 19.6Q29.9 17.9 28 15.9L24 11.7Q26.5 10.1 27.9 7.6Q29.4 5 29.4 1.7Q29.4 -3.4 26.2 -7.2L26.7 -10.1Q27.6 -9.7 28.5 -9.4Q29.5 -9.1 30.5 -9L32.6 -6.6Q32.6 -4 35 -2Q37.4 0 40.7 0Q44.7 0 47.3 -2.8Q50 -5.6 50 -9.8Q50 -12.1 48.8 -14.9Q47.6 -17.6 45.7 -19.7V-23.9Q41.7 -24.7 38.5 -26.9Q35.4 -29.1 34.4 -33.1Q34.6 -33.9 34.8 -34.5Q34.9 -35.2 34.9 -35.8Q34.9 -37.3 34 -39.1Q33.2 -40.9 32 -42.2Q30.9 -43.6 29.9 -43.6Q28.9 -43.6 27.7 -42.1Q26.5 -40.6 25.7 -38.6Q24.8 -36.6 24.8 -35V-35Q19.6 -32.8 15.1 -29.1Q10.5 -25.3 6.7 -20Q3.2 -18.8 0.4 -16.1Q-0.4 -16 -1.2 -15.9Q-1.9 -15.9 -2.6 -15.9Q-5.3 -15.9 -7.4 -16.5Q-9.5 -17.2 -11.6 -17.9Q-13.7 -18.6 -16.3 -18.6Q-21.5 -18.6 -25.7 -16.1Q-30 -13.6 -32.6 -9.3Q-35.2 -5 -35.2 0.5Q-35.2 5 -33.4 9.5Q-31.7 13.9 -27 17.6Q-25.6 18.8 -24 20.1Q-22.3 21.5 -21.2 22.7Q-21.2 24.8 -20.8 26.3Q-20.3 27.8 -19.2 29.3Q-18.1 30.7 -16.2 32.4Q-14.3 34.1 -11.3 36.5Q-10.4 37.2 -9.8 38.3Q-9.3 39.4 -7.7 39.9Q-7.7 41.9 -6 42.7Q-4.4 43.6 0 43.6ZM38.4 31.2Q39.3 31.2 40.6 30.1Q42 29 42.8 28Q44.6 26.7 45.9 24.7Q47.2 22.7 47.2 21Q47.2 19.3 46.3 17.4Q45.5 15.4 43.6 12.6Q42.9 11.6 42.8 10.3Q42.7 9 42.5 7.7Q42.2 6.3 41.2 5.4Q39.7 3.9 37.4 3.7Q35.1 3.4 32.1 3.2Q31.7 3.2 30.6 2.6Q29.5 2.1 27.5 0.2L27.3 5.6L22.2 11.9H32.9Q35.2 11.9 36.6 13.3Q38 14.8 38 17.2V20.7Q36.6 20.7 35.9 21.5Q35.3 22.4 35.3 24.8Q35.3 27.7 36.1 29.4Q36.9 31.2 38.4 31.2ZM41.7 -6.9Q42.5 -6.9 43.2 -7.8Q43.9 -8.7 43.9 -9.6Q43.9 -10.9 42.8 -10.9Q42.1 -10.9 41.4 -10Q40.7 -9.1 40.7 -8.2Q40.7 -6.9 41.7 -6.9ZM8.3 30.5Q9.1 30.5 9.3 29.9Q9.6 29.4 9.6 28.5Q9.6 26.1 9.1 25.1Q8.5 24.1 7.6 23.3Q7.8 22.9 7.8 22.4Q7.8 18.4 2.2 17.3L0.7 17.1Q-1.9 16.6 -2.8 15.2Q-3.7 13.9 -3.7 11.5L-12.7 5.9V14.8Q-12.7 16.8 -11.5 17.9Q-10.3 19 -8.7 19.8Q-7 20.5 -5.4 21.1Q-3.8 21.7 -3.1 22.8Q-2.5 23.5 -1.3 24Q-0.1 24.6 0.7 24.6Q1.4 24.6 1.4 26.2Q1.4 28.3 3.7 29.4Q5.9 30.5 8.3 30.5ZM34.4 -19.1Q35.2 -19.1 35.8 -19.7Q36.3 -20.2 36.3 -21Q36.3 -21.8 35.8 -22.4Q35.2 -22.9 34.4 -22.9Q33.6 -22.9 33 -22.4Q32.5 -21.8 32.5 -21Q32.5 -20.2 33 -19.7Q33.6 -19.1 34.4 -19.1ZM-4.6 39.5Q-5.1 38.8 -5.1 37.6Q-6.4 37.3 -6.8 36.5Q-7.2 35.8 -8.3 34.9Q-12.3 31.7 -14.4 29.8Q-16.5 28 -17.4 26.7Q-18.1 25.8 -18.4 24.6Q-18.8 23.3 -18.8 21.3Q-20.2 19.5 -22.2 17.6Q-24.1 15.6 -25.6 14.5Q-29.1 11.5 -30.1 8Q-31 4.6 -31 0.5Q-31 -3.7 -29.1 -7Q-27.2 -10.4 -23.9 -12.4Q-20.5 -14.4 -16.3 -14.4Q-14.2 -14.4 -12.1 -13.8Q-10 -13.1 -7.7 -12.4Q-5.4 -11.7 -2.6 -11.7Q-0.2 -11.7 2.4 -12.2Q5 -15.1 9.2 -16.2Q13.2 -22 17.9 -26.1Q22.7 -30.2 27.9 -31.9Q27.8 -32.3 27.8 -32.7Q27.8 -33 27.8 -33.4Q27.8 -35.3 28.4 -36.6Q29 -38 30.1 -39Q30.8 -37.9 31.3 -36.9Q31.7 -35.9 31.7 -34.4Q31.7 -33 31.4 -31.9Q32.4 -28 35 -25.4Q37.7 -22.7 41.7 -21.2V-18.4Q43.5 -16.6 44.7 -14.1Q45.9 -11.7 45.9 -9.5Q45.9 -7.1 44.4 -5.4Q42.9 -3.7 40.7 -3.7Q38.7 -3.7 37.3 -5.1Q36 -6.5 36 -8.5L32.4 -12.6Q28.5 -12.7 26.5 -14.3Q24.4 -15.9 24.4 -19Q24.4 -21.3 25.6 -24.7L22.5 -25.9Q21.8 -23.9 21.5 -22.2Q21.1 -20.5 21.1 -19Q21.1 -17.3 21.6 -15.9Q22.1 -14.4 23 -13.2L21.7 -5.8Q23.5 -4.4 24.3 -2.4Q25.2 -0.4 25.2 1.7Q25.2 4.3 23.2 7Q21.2 9.7 18.4 11L25.8 18.4Q27.2 19.8 27.9 20.9Q28.5 22 28.5 23.2Q28.5 24.8 27.7 25.9Q26.9 27 26.8 28.1Q26.1 32 23.7 33.6Q21.3 35.2 16 35.2Q15.8 34.4 15.8 33.5Q15.8 30.6 17.9 28.8Q18.5 28.9 19.3 29.1Q20.1 29.3 20.4 29.3Q21.3 29.3 22.1 28.1Q22.9 26.8 24 24.1Q21.7 23 19.6 21.6Q17.6 20.2 15.1 18.3Q12.6 16.3 9.2 13.3Q4.4 13.1 -0.2 11Q-4.9 8.9 -8.7 5.6Q-12.4 2.3 -14.6 -1.7L-17.9 -0Q-16.9 2 -16.1 4.7Q-15.2 7.5 -15.2 10.6Q-15.2 13 -15.1 15.4Q-14.9 17.8 -13.9 19.7Q-11.8 21.2 -10.5 23.2Q-9.3 25.2 -9.3 27.4L-6.2 30.2Q-4.1 30.3 -2.7 31.5Q-1.3 32.7 -1.3 34.5Q-0.5 34.6 0.4 35.2Q-2.6 36 -4.6 39.5ZM3.4 -15.4 6.7 -18.3 12.3 -25.3 22.4 -32.9 27.1 -35.8Q25.5 -35.8 24.3 -36.6Q23 -37.3 21.8 -38.4Q20.7 -39.4 19.5 -40.2Q18.3 -41 16.9 -41Q15.2 -41 14.1 -39.9Q13.1 -38.8 13.1 -37.2Q13.1 -35.9 13.7 -34.6Q14.4 -33.4 14.4 -32.6Q14.4 -32.2 14.2 -32Q13.9 -31.7 13.6 -31.7Q12.8 -31.7 11.5 -32.6Q10.2 -33.4 8.8 -33.4Q7.2 -33.4 6.1 -32.2Q4.9 -31 4.9 -29.6Q4.9 -28.4 5.6 -27.3Q6.2 -26.3 6.9 -25.4Q7.5 -24.4 7.5 -23.8Q7.5 -23 6.4 -23Q5.8 -23 4.8 -23.2Q3.8 -23.4 2.9 -23.4Q1.5 -23.4 0.7 -22.6Q-0 -21.7 -0 -20.5Q-0 -19.2 0.9 -17.9Q1.8 -16.6 3.4 -15.4ZM-39.5 15.4Q-36.8 15.4 -34.4 14.4Q-32 13.3 -30.5 11.3L-33.7 2.1V-5.6Q-35.4 -5.6 -36.2 -4.4Q-37 -3.2 -37.3 -1.3Q-37.7 0.5 -38.1 2.3Q-38.5 4.1 -39.3 5.4Q-40.2 6.6 -42 6.6Q-44.4 6.6 -45.9 5.9Q-47.5 5.1 -48.6 5.1Q-50 5.1 -50 6.8Q-50 8.5 -48.7 10.5Q-47.3 12.6 -45 14Q-42.6 15.4 -39.5 15.4ZM35.3 -37.1Q33.9 -37.1 32.6 -36.8V-31.2L36.8 -25.4L44.5 -20.7Q46.8 -20.7 48.2 -21.3Q49.6 -22 49.6 -23.1Q49.6 -23.9 49 -24.1Q48.3 -24.4 47.5 -24.4Q46.7 -24.5 46.3 -24.6Q46 -24.9 45.7 -25.5Q45.5 -26.1 45.2 -27.7Q44.3 -32.6 42 -34.8Q42.2 -36.3 42.2 -37.5Q42.2 -39.1 41.8 -40.2Q41.5 -41.3 40.9 -41.3Q40 -41.3 38.8 -40.1Q37.7 -38.9 36.6 -37Q36.3 -37.1 36 -37.1Q35.6 -37.1 35.3 -37.1Z"/></g><path class="v1" stroke-width="7.500" d="M-14 41l10 10-10 10"/><path class="v2" stroke-width="7.500" d="M5 41l10 10-10 10"/></svg><b>Trot or gallop</b></button>
+  <button class="c" id="pause" aria-label="Pause"><i class="glass"></i><svg viewBox="-50 -50 100 100" stroke-width="9"><path d="M-11-16v32M11-16v32"/></svg></button>
+</div>
+<div id="way" aria-hidden="true"><span id="wayName"></span><ol id="wayBar"></ol></div>
+<div id="open" hidden>
+  <div id="map" aria-label="Small map"><canvas id="land"></canvas><div id="marks"></div><i id="edge"></i><svg id="me" viewBox="-12 -12 24 24" aria-hidden="true"><path d="M0-10L8 9 0 4-8 9z"/></svg></div>
+  <button id="strip" aria-label="Next place"><b id="goalName"></b><span id="goalFar"></span></button>
+  <div id="dead" role="status"><h2>Dead end!</h2>The bridge is broken. Only the golden apple gives you wings.<div id="parts"></div></div>
+  <div id="speedometer" aria-hidden="true"></div>
+</div>
+<div id="say" role="status"></div>
+<div class="sheet" id="start"><div>
+  <h1>Pferd, Obst, Puma</h1>
+  <p id="intro">Ride through the flower valley to the rainbow gate. Collect fruit, jump the gates, and throw a fruit when the cheetah comes.</p>
+  <div class="bar" id="bar"><i></i></div>
+  <button class="big" id="play" disabled>Loading</button>
+</div></div>
+<div class="sheet" id="menu" hidden><div>
+  <section><h2>This ride</h2><dl id="stats"></dl><h2 id="keysTitle" style="margin-top:18px">Keys</h2><dl id="keys"></dl></section>
+  <section><h2>Settings</h2>
+    <label class="sw" for="sound"><input type="checkbox" id="sound">Sound</label>
+    <label for="size">Button size <span id="sizeOut"></span><input type="range" id="size" min="70" max="140" step="5"></label>
+    <label for="see">Button strength <span id="seeOut"></span><input type="range" id="see" min="40" max="100" step="5"></label>
+    <label class="sw" for="lefty"><input type="checkbox" id="lefty">Left-handed: steer on the right</label>
+    <label class="sw" for="buzz"><input type="checkbox" id="buzz">Vibrate on a press</label>
+    <label class="sw" for="light"><input type="checkbox" id="light">Simple picture for slow devices</label>
+  </section>
+  <div class="row"><button class="go1" id="resume">Keep riding</button><button id="full">Full screen</button><button id="again">Start again</button></div>
+</div></div>
+<div class="sheet" id="end" hidden><div>
+  <h2>The rainbow gate!</h2><div class="stars" id="stars"></div><dl id="result"></dl>
+  <button class="big" id="replay">Ride again</button>
+</div></div>
+<div class="sheet" id="turn"><h2>Please turn your phone sideways</h2></div>
+</body>
+</html>
