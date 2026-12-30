@@ -6,8 +6,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#8FBCE8">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'><path fill='%23C93A2E' d='M1 3h6v3H6v1H2V6H1z'/><path fill='%236E9A45' d='M4 1h2v1H5v1H4z'/></svg>">
-  <script type="module" crossorigin src="./assets/index-DsB4N-t8.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-D2OaMZu5.css">
+  <script type="module" crossorigin src="./assets/index-Z7RApTPS.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CSOb-liV.css">
 </head>
 <body>
 <canvas id="view" aria-label="The flower valley"></canvas>
@@ -28,10 +28,17 @@
 </div>
 <div id="way" aria-hidden="true"><span id="wayName"></span><ol id="wayBar"></ol></div>
 <div id="open" hidden>
-  <div id="map" aria-label="Small map"><canvas id="land"></canvas><div id="marks"></div><i id="edge"></i><svg id="me" viewBox="-12 -12 24 24" aria-hidden="true"><path d="M0-10L8 9 0 4-8 9z"/></svg></div>
-  <button id="strip" aria-label="Next place"><b id="goalName"></b><span id="goalFar"></span></button>
+  <button id="map" aria-label="Open the big map"><canvas id="land"></canvas><div id="marks"></div><i id="edge"></i><svg id="me" viewBox="-12 -12 24 24" aria-hidden="true"><path d="M0-10L8 9 0 4-8 9z"/></svg></button>
+  <button id="strip"><b id="goalName"></b><span id="goalFar"></span></button>
   <div id="dead" role="status"><h2>Dead end!</h2>The bridge is broken. Only the golden apple gives you wings.<div id="parts"></div></div>
   <div id="speedometer" aria-hidden="true"></div>
+</div>
+<div id="book" role="dialog" aria-label="Map" hidden>
+  <img id="mapPicture" alt=""><i id="mapHalo"></i>
+  <svg id="mapTrail" aria-hidden="true"><g id="mapWay"><polyline class="edge"/><polyline class="line"/></g></svg>
+  <div id="spots"></div><svg id="mapMe" viewBox="-12 -12 24 24" aria-hidden="true"><path d="M0-11L8.5 9 0 4.5-8.5 9z"/></svg>
+  <div id="mapCard" class="wood"><b id="mapName"></b><span id="mapText"></span><span id="mapFar"></span><button id="mapGo">Ride there</button></div>
+  <button id="mapClose" aria-label="Close the map">✕</button>
 </div>
 <div id="say" role="status"></div>
 <div class="sheet" id="start"><div>
@@ -49,6 +56,10 @@
     <label class="sw" for="lefty"><input type="checkbox" id="lefty">Left-handed: steer on the right</label>
     <label class="sw" for="buzz"><input type="checkbox" id="buzz">Vibrate on a press</label>
     <label class="sw" for="light"><input type="checkbox" id="light">Simple picture for slow devices</label>
+    <details id="advanced"><summary>Advanced</summary>
+      <label for="turn">Turning speed <span id="turnOut"></span><input type="range" id="turn" min="60" max="150" step="10"></label>
+      <label class="sw" for="rate"><input type="checkbox" id="rate">Show the pictures a second</label>
+    </details>
   </section>
   <div class="row"><button class="go1" id="resume">Keep riding</button><button id="full">Full screen</button><button id="again">Start again</button></div>
 </div></div>
@@ -56,6 +67,6 @@
   <h2>The rainbow gate!</h2><div class="stars" id="stars"></div><dl id="result"></dl>
   <button class="big" id="replay">Ride again</button>
 </div></div>
-<div class="sheet" id="turn"><h2>Please turn your phone sideways</h2></div>
+<div class="sheet" id="sideways"><h2>Please turn your phone sideways</h2></div>
 </body>
 </html>
