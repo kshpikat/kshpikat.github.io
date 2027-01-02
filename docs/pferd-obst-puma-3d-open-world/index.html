@@ -6,8 +6,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#8FBCE8">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'><path fill='%23C93A2E' d='M1 3h6v3H6v1H2V6H1z'/><path fill='%236E9A45' d='M4 1h2v1H5v1H4z'/></svg>">
-  <script type="module" crossorigin src="./assets/index-BMgi_qP-.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BZfiGUdE.css">
+  <script type="module" crossorigin src="./assets/index-CCumsOLG.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-Tajvzt7p.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-UoVCBDMN.css">
 </head>
 <body>
 <canvas id="view" data-label="valley"></canvas>
@@ -52,7 +53,8 @@
   <p id="intro" data-t="introPath"></p>
   <div class="bar" id="bar"><i></i></div>
   <button class="big" id="play" disabled data-t="loading"></button>
-  <button id="fresh" hidden data-t="fresh"></button>
+  <button class="soft travel" hidden></button>
+  <button class="soft" id="fresh" hidden data-t="fresh"></button>
 </div></div>
 <div class="sheet" id="menu" hidden><div>
   <section><h2 id="menuTitle" data-t="thisRide"></h2><dl id="stats"></dl><h2 id="keysTitle" style="margin-top:18px" data-t="keys"></h2><dl id="keys"></dl></section>
@@ -71,11 +73,11 @@
       <label class="sw" for="rate"><input type="checkbox" id="rate"><span data-t="rate"></span></label>
     </details>
   </section>
-  <div class="row"><button class="go1" id="resume" data-t="resume"></button><button id="full" data-t="full"></button><button id="again" data-t="again"></button></div>
+  <div class="row"><button class="go1" id="resume" data-t="resume"></button><button id="full" data-t="full"></button><button id="again" data-t="again"></button><button class="travel" hidden></button></div>
 </div></div>
 <div class="sheet" id="end" hidden><div>
   <h2 data-t="end"></h2><div class="stars" id="stars"></div><dl id="result"></dl>
-  <button class="big" id="onward" data-t="onward" hidden></button><button class="big" id="replay" data-t="replay"></button>
+  <p id="nextZone" hidden></p><div class="bar" id="nextBar" hidden><i></i></div><button class="big" id="replay" data-t="replay"></button>
 </div></div>
 <div class="sheet" id="sideways"><h2 data-t="sideways"></h2></div>
 </body>
